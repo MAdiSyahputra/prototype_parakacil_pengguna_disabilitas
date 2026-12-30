@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layanan KTP - Parak Acil</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="ktp" data-auth="1">
+<a class="skip" href="#utama">Lewati ke konten utama</a>
+<header>
+<div class="hd">
+<a href="beranda.html"><img src="logo.png" alt="Parak Acil Online, ke beranda"></a>
+<nav class="menu-pub" aria-label="Menu utama"><ul>
+<li><a href="beranda.html">Beranda</a></li>
+<li><a href="riwayat.html">Riwayat permohonan</a></li>
+<li><a href="dokumen.html">Dokumen</a></li>
+<li><a href="lampiran.html">Contoh lampiran</a></li>
+<li><a href="kontak.html">Kontak &amp; alamat</a></li>
+<li class="akun"><a href="profil.html"><span class="avatar" id="avatar" aria-hidden="true"></span><span class="sr">Profil: </span><span id="nama-akun"></span></a></li>
+<li><button type="button" id="keluar" class="keluar">Keluar</button></li>
+</ul></nav>
+</div>
+</header>
+<main id="utama" class="w">
+<div id="pesan-ok" role="status"></div><div id="pesan-err" role="alert"></div>
+<noscript><p class="box error">Situs ini memerlukan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript>
+<nav class="jejak" aria-label="Jejak halaman"><ol><li><a href="beranda.html">Beranda</a></li><li>Layanan KTP</li></ol></nav>
+
+<div class="judul-halaman">
+<div>
+<h1>Layanan KTP</h1>
+<p>Ceklis layanan di bawah sesuai keperluan Anda.</p>
+</div>
+<p class="jam-buka"><span>Jam buka</span><strong>08.00 sampai 14.00</strong></p>
+</div>
+<div id="rk"></div>
+
+<form id="f" class="form-kartu" novalidate>
+
+<form id="f" class="form-kartu" novalidate>
+
+<fieldset><legend>Tempat pengambilan</legend>
+<div class="opsi"><div class="pilih"><input type="radio" name="tempat" id="tempat" value="Diambil di UPT Capil Kecamatan Banjarmasin Barat" required><label for="tempat">Diambil di UPT Capil Kecamatan Banjarmasin Barat</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="tempat" id="tempat2" value="Diambil di UPT Capil Kecamatan Banjarmasin Timur" required><label for="tempat2">Diambil di UPT Capil Kecamatan Banjarmasin Timur</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="tempat" id="tempat3" value="Diambil di UPT Capil Kecamatan Banjarmasin Utara" required><label for="tempat3">Diambil di UPT Capil Kecamatan Banjarmasin Utara</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="tempat" id="tempat4" value="Diambil di UPT Capil Kecamatan Banjarmasin Selatan" required><label for="tempat4">Diambil di UPT Capil Kecamatan Banjarmasin Selatan</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="tempat" id="tempat5" value="Diambil di UPT Capil Kecamatan Banjarmasin Tengah" required><label for="tempat5">Diambil di UPT Capil Kecamatan Banjarmasin Tengah</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="tempat" id="tempat6" value="BAKUJUK Gratis (diantar ke rumah Sabtu-Minggu, khusus warga Kec. Banjarmasin Utara)" required><label for="tempat6">BAKUJUK Gratis (diantar ke rumah Sabtu-Minggu, khusus warga Kec. Banjarmasin Utara)</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="tempat" id="tempat7" value="BAKUJUK Gratis (diantar ke rumah Sabtu-Minggu, khusus warga Kec. Banjarmasin Tengah)" required><label for="tempat7">BAKUJUK Gratis (diantar ke rumah Sabtu-Minggu, khusus warga Kec. Banjarmasin Tengah)</label></div></div>
+</fieldset>
+
+<fieldset><legend>Keperluan</legend>
+<div class="opsi"><div class="pilih"><input type="radio" name="keperluan" id="keperluan" value="Penerbitan baru" required><label for="keperluan">Penerbitan baru</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="keperluan" id="keperluan2" value="Penerbitan karena hilang / rusak" required><label for="keperluan2">Penerbitan karena hilang / rusak</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="keperluan" id="keperluan3" value="Penerbitan karena pindah datang" required><label for="keperluan3">Penerbitan karena pindah datang</label></div></div>
+<div class="opsi"><div class="pilih"><input type="radio" name="keperluan" id="keperluan4" value="Penerbitan karena perubahan data" required><label for="keperluan4">Penerbitan karena perubahan data</label></div></div>
+</fieldset>
+
+<div class="aksi-form">
+<a class="btn luar" href="beranda.html">Kembali</a>
+<button type="submit">Lanjutkan permohonan</button>
+</div>
+</form>
+</main>
+<nav class="w pin" aria-label="Pintasan di akhir halaman"><ul><li><a href="riwayat.html">Riwayat permohonan</a></li><li><a href="kontak.html">Kontak &amp; alamat</a></li><li><a href="beranda.html">Beranda</a></li></ul></nav>
+<footer><div class="w"><p>Prototipe untuk penelitian skripsi, bukan layanan resmi Disdukcapil. Data hanya tersimpan di browser perangkat ini dan hanya untuk pengujian.</p></div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

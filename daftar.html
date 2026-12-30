@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar akun - Parak Acil</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="daftar" data-auth="0">
+<a class="skip" href="#utama">Lewati ke konten utama</a>
+<header>
+<div class="hd">
+<a href="index.html"><img src="logo.png" alt="Parak Acil Online, ke beranda"></a>
+<nav class="menu-pub" aria-label="Menu utama"><ul>
+<li><a href="index.html">Beranda</a></li>
+<li><a href="index.html#tentang">Tentang</a></li>
+<li><a href="index.html#bantuan">Bantuan</a></li>
+<li><a class="masuk" href="masuk.html">Masuk</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="utama" class="w">
+<div class="w"><div id="pesan-ok" role="status"></div><div id="pesan-err" role="alert"></div>
+<noscript><p class="box error">Situs ini memerlukan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript></div>
+<div class="auth-latar"><div class="auth-kartu">
+<div class="auth-isi">
+<a class="kembali" href="index.html"><span aria-hidden="true">←</span> Kembali ke beranda</a>
+<h1>Daftar akun</h1>
+<div id="rk"></div>
+<form id="f" novalidate>
+<div><label for="nama">Nama lengkap sesuai KTP</label><input id="nama" name="nama" type="text" autocomplete="name" required></div>
+<div><label for="nik">NIK</label><p class="hint" id="nik-h">16 digit angka, tanpa spasi.</p><input id="nik" name="nik" type="text" autocomplete="off" required aria-describedby="nik-h" inputmode="numeric" maxlength="16"></div>
+<div><label for="email">Alamat surel</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="password">Kata sandi</label><p class="hint" id="password-h">Minimal 8 karakter. Anda boleh menempel kata sandi dari pengelola sandi.</p>
+<div class="kata-sandi"><input id="password" name="password" type="password" autocomplete="new-password" required aria-describedby="password-h"><button type="button" class="mata" data-mata="password"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/><path class="garis" d="M3 3l18 18"/></svg><span class="sr">Tampilkan kata sandi</span></button></div></div>
+<p><button type="submit" class="penuh">Daftar akun</button></p>
+</form>
+<div id="info-sandi" class="sr" role="status"></div>
+<p class="alt">Sudah punya akun? <a href="masuk.html">Masuk sekarang</a></p>
+</div>
+<div class="auth-panel">
+<h2>Layanan Kependudukan di Ujung Jari Anda</h2>
+<p>Nikmati kemudahan dan kecepatan dalam mengurus keperluan administrasi kependudukan tanpa perlu datang langsung ke kantor.</p>
+<img src="parakacilonline.png" alt="">
+</div>
+</div></div>
+</main>
+<footer><div class="w"><p>Prototipe untuk penelitian skripsi, bukan layanan resmi Disdukcapil. Data hanya tersimpan di browser perangkat ini dan hanya untuk pengujian.</p></div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>
